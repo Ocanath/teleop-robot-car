@@ -1,0 +1,3 @@
+[submodule "embedded/cattoy-master"]
+	path = embedded/cattoy-master
+	url = https://github.com/ocanath/esp-can-master
