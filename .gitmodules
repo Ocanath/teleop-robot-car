@@ -10,3 +10,6 @@
 [submodule "pcb/robot-cortex-pcb"]
 	path = pcb/robot-cortex-pcb
 	url = https://github.com/ocanath/robot-cortex-pcb
+[submodule "control-software/control-dashboard"]
+	path = control-software/control-dashboard
+	url = https://github.com/ocanath/rt-plotter-sdl
