@@ -4,3 +4,9 @@
 [submodule "embedded/foc-code"]
 	path = embedded/foc-code
 	url = https://github.com/ocanath/foc-code
+[submodule "pcb/hp-foc-pcb"]
+	path = pcb/hp-foc-pcb
+	url = https://github.com/ocanath/hp-foc-pcb
+[submodule "pcb/robot-cortex-pcb"]
+	path = pcb/robot-cortex-pcb
+	url = https://github.com/ocanath/robot-cortex-pcb
