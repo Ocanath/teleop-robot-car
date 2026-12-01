@@ -1,3 +1,6 @@
 [submodule "embedded/cattoy-master"]
 	path = embedded/cattoy-master
 	url = https://github.com/ocanath/esp-can-master
+[submodule "embedded/foc-code"]
+	path = embedded/foc-code
+	url = https://github.com/ocanath/foc-code
